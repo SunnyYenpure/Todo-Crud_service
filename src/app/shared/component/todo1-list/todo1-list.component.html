@@ -1,0 +1,16 @@
+<ul class="list-group mt-5">
+  <li
+    *ngFor="let todo1 of todoarr1"
+    class="list-group-item d-flex justify-content-between"
+  >
+    <strong>
+      {{ todo1.todoitem }}
+    </strong>
+    <div>
+      <!-- <button class="btn btn-sm btn-outline-primary mr-2">Edit</button>
+      <button class="btn btn-sm btn-outline-danger">Remove</button> -->
+          <button mat-raised-button class="mr-2" color="accent">Edit</button>
+       <button mat-raised-button color="warn">Remove</button>
+    </div>
+  </li>
+</ul>

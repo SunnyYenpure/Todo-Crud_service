@@ -1,0 +1,28 @@
+<ul class="list-group" *ngIf="todoarr.length>0;
+  else notodos">
+  <li
+    *ngFor="let todo of todoarr"
+    class="list-group-item d-flex justify-content-between"
+  >
+    <strong>
+      {{ todo.todoitem }}
+    </strong>
+    <div>
+      <!-- <button class="btn btn-sm btn-outline-info mr-2">Edit</button>
+      <button class="btn btn-sm btn-outline-danger">Remove</button> -->
+                 <button
+                 (click)="onedit(todo)"
+                 mat-raised-button class="mr-2" color="accent">Edit</button>
+
+       <button 
+       (click)="onremovetodo(todo.todoid)"
+       mat-raised-button color="warn">Remove</button>
+    </div>
+  </li>
+</ul>
+
+<ng-template #notodos>
+  <p class="alert alert-danger">
+    No Todos List.....!!!
+  </p>
+</ng-template>

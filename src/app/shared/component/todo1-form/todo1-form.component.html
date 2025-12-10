@@ -1,0 +1,19 @@
+<div class="card">
+  <div class="card-body">
+    <form #todoform="ngForm" (ngSubmit)="ontodoadd()">
+      <div class="form-group">
+        <label for="text">TodoItem</label>
+        <input
+          type="text"
+          class="form-control"
+          ngModel
+          name="todoitem"
+          #todoitem="ngModel"
+        />
+      </div>
+      <div>
+        <button class="btn btn-sm btn-outline-primary">Add Todo</button>
+      </div>
+    </form>
+  </div>
+</div>

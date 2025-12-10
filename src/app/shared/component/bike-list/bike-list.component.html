@@ -1,0 +1,18 @@
+<ul class="list-group mt-5">
+    <li 
+    *ngFor="let bike of bikearray"
+    class="list-group-item d-flex justify-content-between">
+        <strong>{{bike.todoitem}}</strong>
+        <div>
+            <!-- <button class="btn btn-sm btn-outline-primary mr-2">Edit</button>
+            <button class="btn btn-sm btn-outline-danger">Remove</button> -->
+             <button mat-fab color="primary" aria-label="Example icon button with a bookmark icon" class="mr-4">
+          <mat-icon>bookmark</mat-icon>
+        </button>
+
+        <button mat-fab color="warn" aria-label="Example icon button with a delete icon">
+          <mat-icon>delete</mat-icon>
+        </button>
+        </div>
+    </li>
+</ul>
